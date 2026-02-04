@@ -1,0 +1,27 @@
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+*/.ipynb_checkpoints/*
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Model files
+*.keras
+*.h5
+*.hdf5
+*.pkl
+
+# Dataset
+*.zip
+*.tar.gz
+data/
+dataset/
+
+# Virtual environment
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
